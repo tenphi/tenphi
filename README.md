@@ -27,3 +27,5 @@ I created [Tasty](https://github.com/tenphi/tasty) and [Glaze](https://github.co
 - [Why I spent years trying to make CSS states predictable](https://tenphi.me/blog/why-i-spent-years-trying-to-make-css-states-predictable)
 
 [More projects](https://tenphi.me/portfolio) · [More writing](https://tenphi.me/blog)
+
+<img src="https://umami.tenphi.me/p/auyOCKYtm" alt="" width="1" height="1">
