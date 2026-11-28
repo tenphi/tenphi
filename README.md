@@ -10,12 +10,12 @@ I created [Tasty](https://github.com/tenphi/tasty) and [Glaze](https://github.co
 
 ### Featured work
 
-- **[harnesspm](https://github.com/tenphi/harnesspm)** — Ships library-specific instructions, skills, and tools with npm packages so Claude Code and Codex get guidance for the installed version. [Documentation](https://harnesspm.tenphi.me) · [npm](https://www.npmjs.com/package/@harnesspm/cli)
-- **[Luna](https://github.com/tenphi/luna)** — A personal AI assistant that runs on your Mac and works through Telegram or the terminal. It connects to Apple apps and Gmail and can remember past conversations with Akno. [Documentation](https://luna.tenphi.me)
-- **[Akno](https://github.com/tenphi/akno)** — An agent memory layer built on Markdown files you own, with cited answers, document search, and undoable edits. [Documentation](https://akno.tenphi.me) · [npm](https://www.npmjs.com/package/@tenphi/akno)
 - **[Tasty](https://github.com/tenphi/tasty)** — A CSS-in-JS styling engine for React with a declarative, state-aware DSL, design token integration, and SSR support. [Documentation](https://tasty.style) · [npm](https://www.npmjs.com/package/@tenphi/tasty) · [ESLint plugin](https://github.com/tenphi/eslint-plugin-tasty) · [VS Code extension](https://github.com/tenphi/tasty-vscode-extension)
 - **[Glaze](https://github.com/tenphi/glaze)** — A zero-dependency OKHST color theme generator with WCAG contrast solving for light, dark, and high-contrast schemes. [Documentation](https://glaze.tenphi.me) · [npm](https://www.npmjs.com/package/@tenphi/glaze)
 - **[Cube UI Kit](https://github.com/cube-js/cube-ui-kit)** — The design system behind Cube: 100+ accessible React components built on React Aria, styled with Tasty, themed with Glaze, and running in production. [Storybook](https://main--626ee6db91d1c8004a912249.chromatic.com/)
+- **[harnesspm](https://github.com/tenphi/harnesspm)** — Ships library-specific instructions, skills, and tools with npm packages so Claude Code and Codex get guidance for the installed version. [Documentation](https://harnesspm.tenphi.me) · [npm](https://www.npmjs.com/package/@harnesspm/cli)
+- **[Luna](https://github.com/tenphi/luna)** — A personal AI assistant that runs on your Mac and works through Telegram or the terminal. It connects to Apple apps and Gmail and can remember past conversations with Akno. [Documentation](https://luna.tenphi.me)
+- **[Akno](https://github.com/tenphi/akno)** — An agent memory layer built on Markdown files you own, with cited answers, document search, and undoable edits. [Documentation](https://akno.tenphi.me) · [npm](https://www.npmjs.com/package/@tenphi/akno)
 
 ### Research and developer tools
 
